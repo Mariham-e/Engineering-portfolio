@@ -16,6 +16,7 @@ Graph algorithms, minimum spanning trees and Big O complexity (Kruskal’s algor
 #Technical Skills
 Python: Intermediate — object-oriented programming, algorithms and data structures.
 C++: Currently developing proficiency, with a focus on embedded systems and robotics.
+C — Introductory academic experience with Boolean logic, lexical analysis and parsing using Lex and Yacc.
 Hardware: Arduino, ESP32, RFID modules, sensors and breadboard prototyping.
 Computer Science: Algorithm design, Big O complexity and computational problem-solving.
 Development Tools: PyCharm, GitHub Racket(DrRacket),Terminal and introductory Linux.
