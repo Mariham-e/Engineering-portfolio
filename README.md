@@ -1,26 +1,25 @@
-# Engineering portfolio
+# Smart Dog Shelter — Intelligent Environmental Monitoring and Thermal Management System
 
-Computer Science and AI student exploring robotics, embedded systems, electronics and algorithms through practical learning.
+An ongoing project combining embedded systems, electronics, thermal insulation and environmental monitoring.
 
-## Projects
+## Objectives
+- Monitor temperature and humidity using an ESP32.
+- Investigate condensation, ventilation and insulation.
+- Design and construct a physical shelter and CAD prototype.
 
-- [UCL Robotics Society | Robot build challenge](robotics-workshop-build/README.md)
-- [Arduino sensor experiments](arduino-sensor-experiments/README.md)
-- [RC522 RFID communication](rfid-rc522-experiment/README.md)
-- [ESP32 four-wheel rover](esp32-rover/README.md) - (WORK IN PROGRESS)
+## Progress
+- ESP32 firmware upload and serial communication validated.
+- External LED tested using 3.3 V and subsequently GPIO19 blinking.
+- Physical pushbutton control of LED validated.
+- Non-blocking periodic status messages and button control implemented in the supplied firmware.
+- Next: actual DHT22 sensor readings and validation.
 
-## Academic learning
-Studying at University of Greenwich,  
-Graph algorithms, minimum spanning trees and Big O complexity (Kruskal’s algorithm).
+## Repository guide
+- `firmware/`: individual test sketches.
+- `docs/`: engineering log and troubleshooting.
+- `photos/`: successful and unsuccessful wiring experiments.
+- `videos/`: demonstrations.
+- `circuit-diagrams/`: draft Wokwi wiring and notes.
+- `testing/`: serial output evidence.
 
-#Technical Skills
-Python: Intermediate — object-oriented programming, algorithms and data structures.
-C++: Currently developing proficiency, with a focus on embedded systems and robotics.
-C — Introductory academic experience with Boolean logic, lexical analysis and parsing using Lex and Yacc.
-Hardware: Arduino, ESP32, RFID modules, sensors and breadboard prototyping.
-Computer Science: Algorithm design, Big O complexity and computational problem-solving.
-Development Tools: PyCharm, GitHub Racket(DrRacket),Terminal and introductory Linux.
-Engineering: Developing skills in hardware integration, testing and debugging.
-
-
-This portfolio is a learning log. Workshop builds are collaborative; personal contributions and verified results will be documented as they are established.
+Status: work in progress.
