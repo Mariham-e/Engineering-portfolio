@@ -1,4 +1,4 @@
-# Engineering log — 8–10 December 2026
+# Engineering log — 8–10 December 2026 - For Dog Shelter 
 
 ## Objective
 Validate ESP32 firmware deployment and physical digital input/output before integrating environmental sensors.
